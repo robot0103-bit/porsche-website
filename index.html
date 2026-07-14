@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Porsche — Engineered for the Storm</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Barlow:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<input type="checkbox" id="menuToggle" class="menu-check">
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#home" class="brand-mark">
+      <span class="brand-bolt">
+         <img src="logo.png" alt="Porsche Logo">
+      </span>
+      <span class="brand-word">PORSCHE</span>
+    </a>
+
+    <nav class="primary-nav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#models" class="nav-link">Models</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <label for="menuToggle" class="menu-toggle">
+      <span></span><span></span><span></span>
+    </label>
+  </div>
+
+  <div class="mobile-drawer">
+    <a href="#home" class="mobile-link">Home</a>
+    <a href="#models" class="mobile-link">Models</a>
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <div class="hero-bg" style="background-image:url('hero.jpg')"></div>
+      <div class="hero-gradient"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">The 2026 Range</p>
+      <h1 class="hero-title">
+        Precision<br>
+        <span class="hero-title-accent">is the storm</span><br>
+        before it strikes.
+      </h1>
+      <p class="hero-sub">Every Porsche is built around one idea: control at the edge of chaos. Discover the range engineered to hold the road when everything else lets go.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" type="button">Explore the range</button>
+        <button class="btn btn-ghost" type="button">Build yours</button>
+      </div>
+    </div>
+
+    <div class="scroll-cue">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <div class="voltage-divider"><span></span></div>
+
+  <section class="models" id="models">
+    <div class="section-head">
+      <p class="eyebrow">Models</p>
+      <h2 class="section-title">Four cars. One conviction.</h2>
+      <p class="section-sub">Each model is tuned for a different kind of storm — track, city, distance, or dirt. Choose the one that matches yours.</p>
+    </div>
+
+    <div class="card-grid">
+
+      <div class="model-card">
+        <div class="model-card-media" style="background-image:url('cayenne.jpg')"></div>
+        <div class="model-card-overlay">
+          <div class="model-card-top">
+            <span class="model-card-name">Cayenne</span>
+            <span class="model-card-badge">Gasoline</span>
+          </div>
+          <div class="model-card-bottom">
+            <p class="model-card-desc">The everyday storm: 2 rows, 5 seats, uncompromising on both track and trail.</p>
+            <span class="model-card-arrow">→</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-card-media" style="background-image:url('strike.jpg')"></div>
+        <div class="model-card-overlay">
+          <div class="model-card-top">
+            <span class="model-card-name">Strike Coupé</span>
+            <span class="model-card-badge">Gasoline</span>
+          </div>
+          <div class="model-card-bottom">
+            <p class="model-card-desc">Grand touring, redefined: 2 doors, 2+2 seats, built for the long haul.</p>
+            <span class="model-card-arrow">→</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-card-media" style="background-image:url('bolt.jpg')"></div>
+        <div class="model-card-overlay">
+          <div class="model-card-top">
+            <span class="model-card-name">Bolt Cross</span>
+            <span class="model-card-badge">Gasoline</span>
+          </div>
+          <div class="model-card-bottom">
+            <p class="model-card-desc">No road required: all-wheel drive, raised ride height, 2 doors, 4 seats.</p>
+            <span class="model-card-arrow">→</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="model-card">
+        <div class="model-card-media" style="background-image:url('surge.jpg')"></div>
+        <div class="model-card-overlay">
+          <div class="model-card-top">
+            <span class="model-card-name">Surge EV</span>
+            <span class="model-card-badge">Electric</span>
+          </div>
+          <div class="model-card-bottom">
+            <p class="model-card-desc">Silent, not slow: twin motors, instant torque, 2 doors, 4 seats.</p>
+            <span class="model-card-arrow">→</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="voltage-divider"><span></span></div>
+
+  <section class="about" id="about">
+    <div class="about-media">
+      <div class="about-bg" style="background-image:url('about.jpg')"></div>
+    </div>
+    <div class="about-content">
+      <p class="eyebrow">About Porsche</p>
+      <h2 class="section-title">Built by people who still turn the wrench themselves.</h2>
+      <p class="about-text">Porsche started in a single garage with one rule: nothing leaves the shop unless the person who built it would drive it home. Fifty years later, the garage is bigger, but the rule hasn't moved.</p>
+      <p class="about-text">We don't chase every trend. We chase the feeling of a perfectly weighted wheel, a gearbox that clicks like a well-made watch, and a car that disappears underneath you the moment you stop thinking about it and start driving it.</p>
+
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-number">1974</span>
+          <span class="stat-label">Founded</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">4</span>
+          <span class="stat-label">Model lines</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">38</span>
+          <span class="stat-label">Countries</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="voltage-divider"><span></span></div>
+
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <p class="eyebrow">Get in touch</p>
+      <h2 class="section-title">Ready to feel the difference?</h2>
+      <p class="section-sub">Find your nearest Porsche centre, or send us a message and a specialist will call you back within one business day.</p>
+
+      <form class="contact-form">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Alex Müller">
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="alex@email.com">
+          </div>
+        </div>
+        <div class="field">
+          <label for="model">Model of interest</label>
+          <select id="model" name="model">
+            <option>Cayenne</option>
+            <option>Strike Coupé</option>
+            <option>Bolt Cross</option>
+            <option>Surge EV</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell us what you're looking for..."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="brand-bolt">
+      </span>
+      <span class="brand-word">PORSCHE</span>
+    </div>
+    <div class="footer-links">
+      <a href="#home">Home</a>
+      <a href="#models">Models</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <p class="footer-copy">© 2026 Porsche Motor Company. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
